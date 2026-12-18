@@ -1,0 +1,7 @@
+My Student Project
+
+Name: Solley
+Class: Bsc 
+Course: Computer Software Fundamentals
+
+This is my first project using GitHub.
